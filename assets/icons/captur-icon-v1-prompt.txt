@@ -1,0 +1,13 @@
+Generator: built-in image_gen (transparent_background=true)
+Master: captur-icon-v1.png (original generated PNG)
+Windows format: captur-icon-v1.ico (16, 20, 24, 32, 48, 64, 128, 256 px)
+
+Use case: logo-brand
+Asset type: Windows desktop application icon for Captur, a tiny native screen recorder.
+Primary request: Design one polished, simple, memorable screen capture application icon.
+Subject: A single charcoal rounded-square tile containing four bold off-white L-shaped capture-frame corners enclosing one perfectly circular coral-red recording dot. The frame reads as a screen selection area. Exactly four corner brackets and one red dot. Clear harmonious spacing and centered optical balance.
+Style/medium: Premium contemporary Windows desktop icon, crisp precision geometry with extremely restrained dimensional material finish. Broad smooth surfaces, subtly rounded edges, a slight soft top-edge highlight on the charcoal tile and gentle dimensionality on the red dot; keep it close to flat and highly readable.
+Color palette: Match the existing app: charcoal #202020, off-white #F0F0F0, recording red #E82832. No additional colors.
+Composition/framing: Square 1024x1024 canvas. One icon centered, front-facing, no perspective tilt. Tile fills approximately 86 percent of canvas, with balanced transparent margin. Large thick white capture corners, generous negative space around a large red circular recording dot. White frame has four equal disconnected corners, no fine lines.
+Scene/backdrop: Truly transparent outside the rounded-square tile, preserving alpha. The charcoal tile itself is opaque.
+Constraints: Finished standalone icon asset, no text, no letters, no wordmark, no labels, no mockup, no contact sheet, no surrounding objects, no camera lens, no scissors, no cursor, no play triangle, no gradients outside the icon, no floor, no cast shadow outside the silhouette. Avoid glossy toy appearance, complex details, and thin strokes. Must be recognizable when reduced to 24 pixels.
