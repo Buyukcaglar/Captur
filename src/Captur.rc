@@ -20,6 +20,7 @@ BEGIN
             VALUE "FileDescription",  "Captur screen recorder"
             VALUE "FileVersion",      CAPTUR_VERSION_STR
             VALUE "InternalName",     "Captur"
+            VALUE "LegalCopyright",   "Copyright (c) 2026 Buyukcaglar. MIT License."
             VALUE "OriginalFilename", "Captur.exe"
             VALUE "ProductName",      "Captur"
             VALUE "ProductVersion",   CAPTUR_VERSION_STR

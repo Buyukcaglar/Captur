@@ -79,3 +79,7 @@ Output: `build\Captur.exe`. It is a single self-contained exe (about 470 KB) wit
 - If you resize the captured window while recording, its content is scaled to fit the original frame size.
 - A non-elevated Captur can't hotkey-capture keystrokes while an elevated (admin) window has focus. Use the service install if you need that.
 - `Captur.exe --selftest <out.mp4> <seconds> [hwnd-hex|-] [repeat]` records headlessly and writes a timing report to `<out.mp4>.txt`. Setting `CAPTUR_DEBUG_VISIBLE=1` makes the overlay visible to screenshots, for UI testing. `--icon-test <out.bmp>` renders the tray icons.
+
+## License
+
+[MIT](LICENSE) © 2026 Buyukcaglar
