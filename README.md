@@ -71,7 +71,7 @@ Requirements: Visual Studio 2022 or later with C++ tools, Windows SDK 10.0.22621
 build.cmd
 ```
 
-Output: `build\Captur.exe`. It is a single self-contained exe (about 370 KB) with the CRT linked statically and no dependencies. To make the self-installer, copy it as `Captur-1.0-Setup.exe`.
+Output: `build\Captur.exe`. It is a single self-contained exe (about 470 KB) with the CRT linked statically and no dependencies. To make the self-installer, copy it as `Captur-1.0-Setup.exe`.
 
 ## Notes and limits
 
